@@ -1,0 +1,62 @@
+name: Upload with jf1
+description: >
+  Upload the data/ directory to jolpica-f1 with jf1, using the uploaded branch to skip
+  data that has already been uploaded. The caller must check out the trusted repository
+  (go.mod, go.sum, jf1.toml) at the workspace root, with the data to upload in data/.
+
+inputs:
+  dry-run:
+    description: "'true' to validate the data without saving it, 'false' to upload it"
+    required: true
+  token:
+    description: jolpica-f1 API token
+    required: true
+  go-cache:
+    description: "'true' to restore and save the Go module and build cache"
+    required: false
+    default: 'false'
+  persist-credentials:
+    description: "'true' to keep the GITHUB_TOKEN in the uploaded branch checkout, so it can be pushed"
+    required: false
+    default: 'false'
+
+runs:
+  using: composite
+  steps:
+    - name: Check inputs
+      shell: bash
+      env:
+        DRY_RUN: ${{ inputs.dry-run }}
+      run: |
+        if [ "$DRY_RUN" != 'true' ] && [ "$DRY_RUN" != 'false' ]; then
+          echo "dry-run must be 'true' or 'false', got '$DRY_RUN'"
+          exit 1
+        fi
+
+    - name: Checkout uploaded branch
+      uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      with:
+        ref: uploaded
+        fetch-depth: 0
+        path: uploaded-branch
+        persist-credentials: ${{ inputs.persist-credentials }}
+
+    - name: Set up Go
+      uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff # v5.6.0
+      with:
+        go-version-file: go.mod
+        cache-dependency-path: go.sum
+        cache: ${{ inputs.go-cache }}
+
+    - name: Download dependencies
+      shell: bash
+      run: go mod download all
+
+    # --config and --base-url are passed explicitly so that no other file in the repository
+    # (such as a jf1.toml.yaml found first by the config search) can change where data is sent.
+    - name: Upload
+      shell: bash
+      env:
+        DRY_RUN: ${{ inputs.dry-run }}
+        JF1_SECRET_TOKEN: ${{ inputs.token }}
+      run: go tool jf1 --config jf1.toml --base-url https://api.jolpi.ca upload data/* --dry-run="$DRY_RUN"

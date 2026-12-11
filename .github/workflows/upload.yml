@@ -6,33 +6,50 @@ on:
     paths:
       - 'data/**'
       - '.github/workflows/upload.yml'
+      - '.github/workflows/actions.lock'
+      - '.github/actions/jf1-upload/**'
       - 'go.mod'
       - 'go.sum'
+      - 'jf1.toml'
   push:
     branches: [main]
     paths:
       - 'data/**'
       - '.github/workflows/upload.yml'
+      - '.github/workflows/actions.lock'
+      - '.github/actions/jf1-upload/**'
       - 'go.mod'
       - 'go.sum'
+      - 'jf1.toml'
+
+permissions: {}
+
+# Real uploads run one at a time, so each one sees the uploaded branch the previous one saved.
+# Dry runs for a PR are replaced by the run for its newest commit.
+concurrency:
+  group: upload-${{ github.event_name == 'push' && 'main' || format('pr-{0}', github.event.pull_request.number) }}
+  cancel-in-progress: ${{ github.event_name != 'push' }}
 
 jobs:
-  upload:
-    name: Upload with jf1
+  # Under pull_request_target this job runs the workflow, action and Go tooling from main,
+  # and takes only data/ from the PR. It has read-only permissions and stores no credentials,
+  # and the pr-dry-run environment requires a reviewer to approve it before it can run.
+  dry-run:
+    name: Dry run with jf1
+    if: github.event_name == 'pull_request_target'
     runs-on: ubuntu-latest
+    environment: pr-dry-run
     permissions:
-      contents: write
-      pull-requests: read
+      contents: read
     steps:
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v4.4.0
         with:
-          ref: ${{ github.event.pull_request.base.sha || github.sha }}
+          ref: ${{ github.sha }}
           persist-credentials: false
 
       - name: Checkout PR data
-        if: github.event_name == 'pull_request_target'
-        uses: actions/checkout@v4
+        uses: actions/checkout@v4.4.0
         with:
           ref: ${{ github.event.pull_request.head.sha }}
           allow-unsafe-pr-checkout: true
@@ -42,41 +59,48 @@ jobs:
           persist-credentials: false
 
       - name: Prepare PR data
-        if: github.event_name == 'pull_request_target'
         run: |
+          if [ ! -d pr-data/data ] || [ -L pr-data/data ]; then
+            echo 'PR has no data directory'
+            exit 1
+          fi
           if [ -n "$(find pr-data/data -type l -print -quit)" ]; then
             echo 'Symlinks are not allowed in PR data'
             exit 1
           fi
           rm -rf data
           mv pr-data/data data
+          rm -rf pr-data
 
-      - name: Checkout uploaded branch
-        uses: actions/checkout@v4
+      - name: Dry run upload
+        uses: $/.github/actions/jf1-upload
         with:
-          ref: uploaded
-          fetch-depth: 0
-          path: uploaded-branch
+          dry-run: 'true'
+          token: ${{ secrets.JF1_SECRET_TOKEN }}
 
-      - name: Set up Go
-        uses: actions/setup-go@v5
+  upload:
+    name: Upload to jolpica-f1
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4.4.0
         with:
-          go-version: '1.24'
-          cache-dependency-path: go.sum
-          cache: ${{ github.event_name == 'push' }}
-
-      - name: Download dependencies
-        run: go mod download all
+          persist-credentials: false
 
       - name: Upload
         id: upload
-        run: |
-          go tool jf1 upload data/* --dry-run=${{ github.event_name != 'push' }}
-        env:
-          JF1_SECRET_TOKEN: ${{ secrets.JF1_SECRET_TOKEN }}
+        uses: $/.github/actions/jf1-upload
+        with:
+          dry-run: 'false'
+          token: ${{ secrets.JF1_SECRET_TOKEN }}
+          go-cache: 'true'
+          persist-credentials: 'true'
 
-      - name: Notify Slack on Upload Failure  
-        if: failure() && steps.upload.conclusion == 'failure' && github.event_name == 'push'
+      - name: Notify Slack on Upload Failure
+        if: failure() && steps.upload.conclusion == 'failure'
         uses: slackapi/slack-github-action@v2.1.0
         with:
           webhook: ${{ secrets.SLACK_WEBHOOK_URL }}
@@ -92,9 +116,8 @@ jobs:
                 type: "mrkdwn"
                 text: "<https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}|Upload Log>"
 
-      - uses: EndBug/add-and-commit@v9
+      - uses: EndBug/add-and-commit@v9.1.4
         id: commit
-        if: github.event_name == 'push'
         with:
           add: 'uploaded.gob'
           cwd: uploaded-branch
@@ -108,6 +131,7 @@ jobs:
         with:
           webhook: ${{ secrets.SLACK_WEBHOOK_URL }}
           webhook-type: incoming-webhook
+          # The commit message is left out because it comes from the PR title, which contributors control.
           payload: |
             blocks:
             - type: "section"
@@ -117,4 +141,4 @@ jobs:
             - type: "section"
               text:
                 type: "mrkdwn"
-                text: "<https://github.com/${{ github.repository }}/commit/${{ github.sha }}| ${{ steps.commit.outputs.commit_title }} >"
+                text: "<https://github.com/${{ github.repository }}/commit/${{ github.sha }}|Data commit> · <https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}|Upload log>"
