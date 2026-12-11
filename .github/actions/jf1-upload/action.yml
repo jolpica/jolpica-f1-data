@@ -8,15 +8,19 @@ inputs:
   dry-run:
     description: "'true' to validate the data without saving it, 'false' to upload it"
     required: true
-  token:
+  api-token:
     description: jolpica-f1 API token
     required: true
+  github-token:
+    description: Token used to check out the uploaded branch, and to push to it when persist-credentials is 'true'
+    required: false
+    default: ${{ github.token }}
   go-cache:
     description: "'true' to restore and save the Go module and build cache"
     required: false
     default: 'false'
   persist-credentials:
-    description: "'true' to keep the GITHUB_TOKEN in the uploaded branch checkout, so it can be pushed"
+    description: "'true' to keep github-token in the uploaded branch checkout, so it can be pushed"
     required: false
     default: 'false'
 
@@ -39,6 +43,7 @@ runs:
         ref: uploaded
         fetch-depth: 0
         path: uploaded-branch
+        token: ${{ inputs.github-token }}
         persist-credentials: ${{ inputs.persist-credentials }}
 
     - name: Set up Go
@@ -58,5 +63,5 @@ runs:
       shell: bash
       env:
         DRY_RUN: ${{ inputs.dry-run }}
-        JF1_SECRET_TOKEN: ${{ inputs.token }}
+        JF1_SECRET_TOKEN: ${{ inputs.api-token }}
       run: go tool jf1 --config jf1.toml --base-url https://api.jolpi.ca upload data/* --dry-run="$DRY_RUN"
