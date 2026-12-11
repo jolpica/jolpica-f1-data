@@ -1,13 +1,19 @@
 name: Upload with jf1
 description: >
-  Upload the data/ directory to jolpica-f1 with jf1, using the uploaded branch to skip
+  Upload a data directory to jolpica-f1 with jf1, using the uploaded branch to skip
   data that has already been uploaded. The caller must check out the trusted repository
-  (go.mod, go.sum, jf1.toml) at the workspace root, with the data to upload in data/.
+  (go.mod, go.sum, jf1.toml) at the workspace root, with the data to upload in data-dir.
+  Other repositories can use this action too; it uploads to and records uploads in the
+  calling repository.
 
 inputs:
   dry-run:
     description: "'true' to validate the data without saving it, 'false' to upload it"
     required: true
+  data-dir:
+    description: Directory, relative to the workspace root, holding the data to upload
+    required: false
+    default: data
   api-token:
     description: jolpica-f1 API token
     required: true
@@ -31,9 +37,18 @@ runs:
       shell: bash
       env:
         DRY_RUN: ${{ inputs.dry-run }}
+        DATA_DIR: ${{ inputs.data-dir }}
       run: |
         if [ "$DRY_RUN" != 'true' ] && [ "$DRY_RUN" != 'false' ]; then
           echo "dry-run must be 'true' or 'false', got '$DRY_RUN'"
+          exit 1
+        fi
+        if ! [[ "$DATA_DIR" =~ ^[A-Za-z0-9_-]+(/[A-Za-z0-9_-]+)*$ ]]; then
+          echo "data-dir must be a relative path of plain directory names, got '$DATA_DIR'"
+          exit 1
+        fi
+        if [ ! -d "$DATA_DIR" ] || [ -L "$DATA_DIR" ]; then
+          echo "data-dir '$DATA_DIR' is not a directory"
           exit 1
         fi
 
@@ -63,5 +78,6 @@ runs:
       shell: bash
       env:
         DRY_RUN: ${{ inputs.dry-run }}
+        DATA_DIR: ${{ inputs.data-dir }}
         JF1_SECRET_TOKEN: ${{ inputs.api-token }}
-      run: go tool jf1 --config jf1.toml --base-url https://api.jolpi.ca upload data/* --dry-run="$DRY_RUN"
+      run: go tool jf1 --config jf1.toml --base-url https://api.jolpi.ca upload "$DATA_DIR"/* --dry-run="$DRY_RUN"
