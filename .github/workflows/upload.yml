@@ -131,9 +131,14 @@ jobs:
         with:
           webhook: ${{ secrets.SLACK_WEBHOOK_URL }}
           webhook-type: incoming-webhook
+          # The commit message is left out because it comes from the PR title, which contributors control.
           payload: |
             blocks:
             - type: "section"
               text:
                 type: "mrkdwn"
-                text: "<https://github.com/${{ github.repository }}/commit/${{ github.sha }}| ${{ steps.commit.outputs.commit_title }} >"
+                text: "*Uploaded new data from public jolpica-f1-data*"
+            - type: "section"
+              text:
+                type: "mrkdwn"
+                text: "<https://github.com/${{ github.repository }}/commit/${{ github.sha }}|Data commit> · <https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}|Upload log>"
