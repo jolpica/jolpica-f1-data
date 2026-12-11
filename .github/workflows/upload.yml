@@ -76,15 +76,28 @@ jobs:
         uses: $/.github/actions/jf1-upload
         with:
           dry-run: 'true'
-          token: ${{ secrets.JF1_SECRET_TOKEN }}
+          api-token: ${{ secrets.JF1_SECRET_TOKEN }}
 
+  # The uploaded branch only accepts pushes from jolpica-bot, so the upload record is pushed with a
+  # jolpica-bot token limited to this repository, and the job's GITHUB_TOKEN is read-only. The upload
+  # environment only allows main, so the bot's private key is not available to any other job or branch.
   upload:
     name: Upload to jolpica-f1
     if: github.event_name == 'push'
     runs-on: ubuntu-latest
+    environment: upload
     permissions:
-      contents: write
+      contents: read
     steps:
+      - name: Generate jolpica-bot token
+        id: app-token
+        uses: actions/create-github-app-token@v2.2.2
+        with:
+          app-id: ${{ vars.JOLPICA_BOT_APP_ID }}
+          private-key: ${{ secrets.JOLPICA_BOT_APP_PRIVATE_KEY }}
+          repositories: ${{ github.event.repository.name }}
+          permission-contents: write
+
       - name: Checkout code
         uses: actions/checkout@v4.4.0
         with:
@@ -95,7 +108,8 @@ jobs:
         uses: $/.github/actions/jf1-upload
         with:
           dry-run: 'false'
-          token: ${{ secrets.JF1_SECRET_TOKEN }}
+          api-token: ${{ secrets.JF1_SECRET_TOKEN }}
+          github-token: ${{ steps.app-token.outputs.token }}
           go-cache: 'true'
           persist-credentials: 'true'
 
