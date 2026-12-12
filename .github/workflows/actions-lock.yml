@@ -19,8 +19,6 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  # Keep in step with the github/gh-actions-lock@verify/ tag in the verify job.
-  GH_ACTIONS_LOCK_VERSION: v0.5.1
   LOCKFILE: .github/workflows/actions.lock
   COMMIT_MESSAGE: Regenerate actions.lock
 
@@ -57,22 +55,18 @@ jobs:
           # gh actions-lock runs without push credentials; the push step supplies the token itself.
           persist-credentials: false
 
-      - name: Install gh-actions-lock
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh extension install github/gh-actions-lock --pin "$GH_ACTIONS_LOCK_VERSION"
-
+      # GitHub publishes no separate "update" action, so this reuses the verify action: its args input is passed
+      # straight to the gh-actions-lock binary, which the action downloads and checks against its checksums.json.
+      # Unlike `gh extension install`, the action itself is pinned by actions.lock and bumped by Dependabot.
       # --no-narrow keeps partial versions such as @v4 as written, so the only file this job changes is
       # actions.lock and it never edits a workflow on the PR author's behalf.
       - name: Regenerate actions.lock
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh actions-lock --no-narrow
+        uses: github/gh-actions-lock@verify/v0.5.1
+        with:
+          args: --no-narrow
 
       - name: Verify actions.lock
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh actions-lock --verify
+        uses: github/gh-actions-lock@verify/v0.5.1
 
       - name: Check changes
         id: changes
