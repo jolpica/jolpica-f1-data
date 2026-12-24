@@ -95,7 +95,7 @@ jobs:
     needs: dry-run
     if: ${{ !cancelled() && needs.dry-run.result != 'skipped' }}
     runs-on: ubuntu-latest
-    environment: pr-dry-run
+    environment: pr-comment
     permissions:
       contents: read
     steps:
