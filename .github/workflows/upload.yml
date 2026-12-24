@@ -214,3 +214,28 @@ jobs:
               text:
                 type: "mrkdwn"
                 text: "<https://github.com/${{ github.repository }}/commit/${{ github.sha }}|Data commit> · <https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}|Upload log>"
+
+      - name: Generate jolpica-f1-scheduled token
+        id: dump-token
+        if: success() && steps.commit.outputs.committed == 'true'
+        uses: actions/create-github-app-token@v2.2.2
+        with:
+          app-id: ${{ vars.JOLPICA_BOT_APP_ID }}
+          private-key: ${{ secrets.JOLPICA_BOT_APP_PRIVATE_KEY }}
+          owner: ${{ github.repository_owner }}
+          repositories: jolpica-f1-scheduled
+          permission-actions: write
+
+      - name: Trigger new database dump in jolpica-f1-scheduled
+        if: success() && steps.commit.outputs.committed == 'true'
+        uses: actions/github-script@v7.1.0
+        with:
+          github-token: ${{ steps.dump-token.outputs.token }}
+          script: |
+            await github.rest.actions.createWorkflowDispatch({
+              owner: context.repo.owner,
+              repo: 'jolpica-f1-scheduled',
+              workflow_id: 'database-dump.yml',
+              ref: 'main',
+              inputs: {}
+            });
