@@ -77,6 +77,67 @@ jobs:
         with:
           dry-run: 'true'
           api-token: ${{ secrets.JF1_SECRET_TOKEN }}
+          summary-file: dry-run-summary.md
+
+      - name: Save dry run summary
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4.6.2
+        with:
+          name: dry-run-summary
+          path: dry-run-summary.md
+          if-no-files-found: ignore
+
+  # Posts the dry run table as a comment from jolpica-bot, updating its earlier comment if there is one.
+  # This job never checks out or runs PR code; it only reads the markdown file from the dry run,
+  # which jf1 builds from the API response, so the PR can't run anything with the bot token.
+  comment:
+    name: Comment dry run results
+    needs: dry-run
+    if: ${{ !cancelled() && needs.dry-run.result != 'skipped' }}
+    runs-on: ubuntu-latest
+    environment: pr-comment
+    permissions:
+      contents: read
+    steps:
+      - name: Generate jolpica-bot token
+        id: app-token
+        uses: actions/create-github-app-token@v2.2.2
+        with:
+          app-id: ${{ vars.JOLPICA_BOT_APP_ID }}
+          private-key: ${{ secrets.JOLPICA_BOT_APP_PRIVATE_KEY }}
+          repositories: ${{ github.event.repository.name }}
+          permission-pull-requests: write
+
+      - name: Download dry run summary
+        uses: actions/download-artifact@v4.3.0
+        with:
+          name: dry-run-summary
+        continue-on-error: true
+
+      - name: Create or update comment
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+          REPO: ${{ github.repository }}
+          PR: ${{ github.event.pull_request.number }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          DRY_RUN_RESULT: ${{ needs.dry-run.result }}
+        run: |
+          marker='<!-- jf1-dry-run-summary -->'
+          if [ -f dry-run-summary.md ]; then
+            body=$(cat dry-run-summary.md)
+          else
+            body="$marker"$'\nThe dry run did not produce a summary.'
+          fi
+          body+=$'\n\n'"[Dry run](${RUN_URL}): ${DRY_RUN_RESULT}"
+          # Only update a comment that jolpica-bot wrote, so a contributor can't make it edit theirs.
+          bot='jolpica-bot[bot]'
+          id=$(gh api --paginate "repos/$REPO/issues/$PR/comments" \
+            --jq ".[] | select(.user.login == \"$bot\" and (.body | startswith(\"$marker\"))) | .id" | head -n1)
+          if [ -n "$id" ]; then
+            gh api -X PATCH "repos/$REPO/issues/comments/$id" -f body="$body"
+          else
+            gh api -X POST "repos/$REPO/issues/$PR/comments" -f body="$body"
+          fi
 
   upload:
     name: Upload to jolpica-f1

@@ -21,6 +21,12 @@ inputs:
     description: Token used to check out the uploaded branch, and to push to it when persist-credentials is 'true'
     required: false
     default: ${{ github.token }}
+  summary-file:
+    description: >
+      Optional path, relative to the workspace root, to write a markdown table of the results to.
+      Needs a jf1 version that supports --summary-file.
+    required: false
+    default: ''
   go-cache:
     description: "'true' to restore and save the Go module and build cache"
     required: false
@@ -79,5 +85,11 @@ runs:
       env:
         DRY_RUN: ${{ inputs.dry-run }}
         DATA_DIR: ${{ inputs.data-dir }}
+        SUMMARY_FILE: ${{ inputs.summary-file }}
         JF1_SECRET_TOKEN: ${{ inputs.api-token }}
-      run: go tool jf1 --config jf1.toml --base-url https://api.jolpi.ca upload "$DATA_DIR"/* --dry-run="$DRY_RUN"
+      run: |
+        args=()
+        if [ -n "$SUMMARY_FILE" ]; then
+          args+=(--summary-file "$SUMMARY_FILE")
+        fi
+        go tool jf1 --config jf1.toml --base-url https://api.jolpi.ca upload "$DATA_DIR"/* --dry-run="$DRY_RUN" "${args[@]}"
