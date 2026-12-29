@@ -1,0 +1,2130 @@
+[
+  {
+    "object_type": "Round",
+    "foreign_keys": {
+      "circuit_id": "circuit_vgMkq5S2",
+      "year": 2027
+    },
+    "objects": [
+      {
+        "number": 1,
+        "name": "Bahrain Grand Prix",
+        "date": "2027-03-14",
+        "race_number": 1173,
+        "wikipedia": "https://en.wikipedia.org/wiki/2027_Bahrain_Grand_Prix",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Session",
+    "foreign_keys": {
+      "year": 2027,
+      "round": 1
+    },
+    "objects": [
+      {
+        "number": 1,
+        "type": "FP1",
+        "timestamp": "2027-03-12T11:30:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Bahrain",
+        "is_cancelled": false
+      },
+      {
+        "number": 2,
+        "type": "SQ1",
+        "timestamp": "2027-03-12T15:30:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Bahrain",
+        "is_cancelled": false
+      },
+      {
+        "number": 3,
+        "type": "SQ2",
+        "timestamp": "2027-03-12T15:30:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Bahrain",
+        "is_cancelled": false
+      },
+      {
+        "number": 4,
+        "type": "SQ3",
+        "timestamp": "2027-03-12T15:30:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Bahrain",
+        "is_cancelled": false
+      },
+      {
+        "number": 5,
+        "type": "SR",
+        "timestamp": "2027-03-13T12:00:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Bahrain",
+        "is_cancelled": false
+      },
+      {
+        "number": 6,
+        "type": "Q1",
+        "timestamp": "2027-03-13T16:00:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Bahrain",
+        "is_cancelled": false
+      },
+      {
+        "number": 7,
+        "type": "Q2",
+        "timestamp": "2027-03-13T16:00:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Bahrain",
+        "is_cancelled": false
+      },
+      {
+        "number": 8,
+        "type": "Q3",
+        "timestamp": "2027-03-13T16:00:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Bahrain",
+        "is_cancelled": false
+      },
+      {
+        "number": 9,
+        "type": "R",
+        "timestamp": "2027-03-14T15:00:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Bahrain",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Round",
+    "foreign_keys": {
+      "circuit_id": "circuit_gtqp9VKv",
+      "year": 2027
+    },
+    "objects": [
+      {
+        "number": 2,
+        "name": "Saudi Arabian Grand Prix",
+        "date": "2027-03-21",
+        "race_number": 1174,
+        "wikipedia": "https://en.wikipedia.org/wiki/2027_Saudi_Arabian_Grand_Prix",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Session",
+    "foreign_keys": {
+      "year": 2027,
+      "round": 2
+    },
+    "objects": [
+      {
+        "number": 1,
+        "type": "FP1",
+        "timestamp": "2027-03-19T13:30:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Riyadh",
+        "is_cancelled": false
+      },
+      {
+        "number": 2,
+        "type": "FP2",
+        "timestamp": "2027-03-19T17:00:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Riyadh",
+        "is_cancelled": false
+      },
+      {
+        "number": 3,
+        "type": "FP3",
+        "timestamp": "2027-03-20T13:30:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Riyadh",
+        "is_cancelled": false
+      },
+      {
+        "number": 4,
+        "type": "Q1",
+        "timestamp": "2027-03-20T17:00:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Riyadh",
+        "is_cancelled": false
+      },
+      {
+        "number": 5,
+        "type": "Q2",
+        "timestamp": "2027-03-20T17:00:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Riyadh",
+        "is_cancelled": false
+      },
+      {
+        "number": 6,
+        "type": "Q3",
+        "timestamp": "2027-03-20T17:00:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Riyadh",
+        "is_cancelled": false
+      },
+      {
+        "number": 7,
+        "type": "R",
+        "timestamp": "2027-03-21T18:00:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Riyadh",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Round",
+    "foreign_keys": {
+      "circuit_id": "circuit_5jHWvmoM",
+      "year": 2027
+    },
+    "objects": [
+      {
+        "number": 3,
+        "name": "Australian Grand Prix",
+        "date": "2027-04-04",
+        "race_number": 1175,
+        "wikipedia": "https://en.wikipedia.org/wiki/2027_Australian_Grand_Prix",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Session",
+    "foreign_keys": {
+      "year": 2027,
+      "round": 3
+    },
+    "objects": [
+      {
+        "number": 1,
+        "type": "FP1",
+        "timestamp": "2027-04-02T01:30:00Z",
+        "has_time_data": true,
+        "timezone": "Australia/Melbourne",
+        "is_cancelled": false
+      },
+      {
+        "number": 2,
+        "type": "SQ1",
+        "timestamp": "2027-04-02T05:30:00Z",
+        "has_time_data": true,
+        "timezone": "Australia/Melbourne",
+        "is_cancelled": false
+      },
+      {
+        "number": 3,
+        "type": "SQ2",
+        "timestamp": "2027-04-02T05:30:00Z",
+        "has_time_data": true,
+        "timezone": "Australia/Melbourne",
+        "is_cancelled": false
+      },
+      {
+        "number": 4,
+        "type": "SQ3",
+        "timestamp": "2027-04-02T05:30:00Z",
+        "has_time_data": true,
+        "timezone": "Australia/Melbourne",
+        "is_cancelled": false
+      },
+      {
+        "number": 5,
+        "type": "SR",
+        "timestamp": "2027-04-03T01:00:00Z",
+        "has_time_data": true,
+        "timezone": "Australia/Melbourne",
+        "is_cancelled": false
+      },
+      {
+        "number": 6,
+        "type": "Q1",
+        "timestamp": "2027-04-03T05:00:00Z",
+        "has_time_data": true,
+        "timezone": "Australia/Melbourne",
+        "is_cancelled": false
+      },
+      {
+        "number": 7,
+        "type": "Q2",
+        "timestamp": "2027-04-03T05:00:00Z",
+        "has_time_data": true,
+        "timezone": "Australia/Melbourne",
+        "is_cancelled": false
+      },
+      {
+        "number": 8,
+        "type": "Q3",
+        "timestamp": "2027-04-03T05:00:00Z",
+        "has_time_data": true,
+        "timezone": "Australia/Melbourne",
+        "is_cancelled": false
+      },
+      {
+        "number": 9,
+        "type": "R",
+        "timestamp": "2027-04-04T05:00:00Z",
+        "has_time_data": true,
+        "timezone": "Australia/Melbourne",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Round",
+    "foreign_keys": {
+      "circuit_id": "circuit_0Bbz8sT8",
+      "year": 2027
+    },
+    "objects": [
+      {
+        "number": 4,
+        "name": "Japanese Grand Prix",
+        "date": "2027-04-11",
+        "race_number": 1176,
+        "wikipedia": "https://en.wikipedia.org/wiki/2027_Japanese_Grand_Prix",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Session",
+    "foreign_keys": {
+      "year": 2027,
+      "round": 4
+    },
+    "objects": [
+      {
+        "number": 1,
+        "type": "FP1",
+        "timestamp": "2027-04-09T02:30:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Tokyo",
+        "is_cancelled": false
+      },
+      {
+        "number": 2,
+        "type": "SQ1",
+        "timestamp": "2027-04-09T06:30:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Tokyo",
+        "is_cancelled": false
+      },
+      {
+        "number": 3,
+        "type": "SQ2",
+        "timestamp": "2027-04-09T06:30:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Tokyo",
+        "is_cancelled": false
+      },
+      {
+        "number": 4,
+        "type": "SQ3",
+        "timestamp": "2027-04-09T06:30:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Tokyo",
+        "is_cancelled": false
+      },
+      {
+        "number": 5,
+        "type": "SR",
+        "timestamp": "2027-04-10T02:00:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Tokyo",
+        "is_cancelled": false
+      },
+      {
+        "number": 6,
+        "type": "Q1",
+        "timestamp": "2027-04-10T06:00:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Tokyo",
+        "is_cancelled": false
+      },
+      {
+        "number": 7,
+        "type": "Q2",
+        "timestamp": "2027-04-10T06:00:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Tokyo",
+        "is_cancelled": false
+      },
+      {
+        "number": 8,
+        "type": "Q3",
+        "timestamp": "2027-04-10T06:00:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Tokyo",
+        "is_cancelled": false
+      },
+      {
+        "number": 9,
+        "type": "R",
+        "timestamp": "2027-04-11T06:00:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Tokyo",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Round",
+    "foreign_keys": {
+      "circuit_id": "circuit_UZRLsrE2",
+      "year": 2027
+    },
+    "objects": [
+      {
+        "number": 5,
+        "name": "Chinese Grand Prix",
+        "date": "2027-04-18",
+        "race_number": 1177,
+        "wikipedia": "https://en.wikipedia.org/wiki/2027_Chinese_Grand_Prix",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Session",
+    "foreign_keys": {
+      "year": 2027,
+      "round": 5
+    },
+    "objects": [
+      {
+        "number": 1,
+        "type": "FP1",
+        "timestamp": "2027-04-16T05:30:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Shanghai",
+        "is_cancelled": false
+      },
+      {
+        "number": 2,
+        "type": "FP2",
+        "timestamp": "2027-04-16T09:00:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Shanghai",
+        "is_cancelled": false
+      },
+      {
+        "number": 3,
+        "type": "FP3",
+        "timestamp": "2027-04-17T04:30:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Shanghai",
+        "is_cancelled": false
+      },
+      {
+        "number": 4,
+        "type": "Q1",
+        "timestamp": "2027-04-17T08:00:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Shanghai",
+        "is_cancelled": false
+      },
+      {
+        "number": 5,
+        "type": "Q2",
+        "timestamp": "2027-04-17T08:00:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Shanghai",
+        "is_cancelled": false
+      },
+      {
+        "number": 6,
+        "type": "Q3",
+        "timestamp": "2027-04-17T08:00:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Shanghai",
+        "is_cancelled": false
+      },
+      {
+        "number": 7,
+        "type": "R",
+        "timestamp": "2027-04-18T07:00:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Shanghai",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Round",
+    "foreign_keys": {
+      "circuit_id": "circuit_nukLDdFs",
+      "year": 2027
+    },
+    "objects": [
+      {
+        "number": 6,
+        "name": "Miami Grand Prix",
+        "date": "2027-05-02",
+        "race_number": 1178,
+        "wikipedia": "https://en.wikipedia.org/wiki/2027_Miami_Grand_Prix",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Session",
+    "foreign_keys": {
+      "year": 2027,
+      "round": 6
+    },
+    "objects": [
+      {
+        "number": 1,
+        "type": "FP1",
+        "timestamp": "2027-04-30T17:30:00Z",
+        "has_time_data": true,
+        "timezone": "America/New_York",
+        "is_cancelled": false
+      },
+      {
+        "number": 2,
+        "type": "FP2",
+        "timestamp": "2027-04-30T21:00:00Z",
+        "has_time_data": true,
+        "timezone": "America/New_York",
+        "is_cancelled": false
+      },
+      {
+        "number": 3,
+        "type": "FP3",
+        "timestamp": "2027-05-01T16:30:00Z",
+        "has_time_data": true,
+        "timezone": "America/New_York",
+        "is_cancelled": false
+      },
+      {
+        "number": 4,
+        "type": "Q1",
+        "timestamp": "2027-05-01T20:00:00Z",
+        "has_time_data": true,
+        "timezone": "America/New_York",
+        "is_cancelled": false
+      },
+      {
+        "number": 5,
+        "type": "Q2",
+        "timestamp": "2027-05-01T20:00:00Z",
+        "has_time_data": true,
+        "timezone": "America/New_York",
+        "is_cancelled": false
+      },
+      {
+        "number": 6,
+        "type": "Q3",
+        "timestamp": "2027-05-01T20:00:00Z",
+        "has_time_data": true,
+        "timezone": "America/New_York",
+        "is_cancelled": false
+      },
+      {
+        "number": 7,
+        "type": "R",
+        "timestamp": "2027-05-02T20:00:00Z",
+        "has_time_data": true,
+        "timezone": "America/New_York",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Round",
+    "foreign_keys": {
+      "circuit_id": "circuit_xo04lqNS",
+      "year": 2027
+    },
+    "objects": [
+      {
+        "number": 7,
+        "name": "Canadian Grand Prix",
+        "date": "2027-05-23",
+        "race_number": 1179,
+        "wikipedia": "https://en.wikipedia.org/wiki/2027_Canadian_Grand_Prix",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Session",
+    "foreign_keys": {
+      "year": 2027,
+      "round": 7
+    },
+    "objects": [
+      {
+        "number": 1,
+        "type": "FP1",
+        "timestamp": "2027-05-21T16:30:00Z",
+        "has_time_data": true,
+        "timezone": "America/Montreal",
+        "is_cancelled": false
+      },
+      {
+        "number": 2,
+        "type": "SQ1",
+        "timestamp": "2027-05-21T20:30:00Z",
+        "has_time_data": true,
+        "timezone": "America/Montreal",
+        "is_cancelled": false
+      },
+      {
+        "number": 3,
+        "type": "SQ2",
+        "timestamp": "2027-05-21T20:30:00Z",
+        "has_time_data": true,
+        "timezone": "America/Montreal",
+        "is_cancelled": false
+      },
+      {
+        "number": 4,
+        "type": "SQ3",
+        "timestamp": "2027-05-21T20:30:00Z",
+        "has_time_data": true,
+        "timezone": "America/Montreal",
+        "is_cancelled": false
+      },
+      {
+        "number": 5,
+        "type": "SR",
+        "timestamp": "2027-05-22T16:00:00Z",
+        "has_time_data": true,
+        "timezone": "America/Montreal",
+        "is_cancelled": false
+      },
+      {
+        "number": 6,
+        "type": "Q1",
+        "timestamp": "2027-05-22T20:00:00Z",
+        "has_time_data": true,
+        "timezone": "America/Montreal",
+        "is_cancelled": false
+      },
+      {
+        "number": 7,
+        "type": "Q2",
+        "timestamp": "2027-05-22T20:00:00Z",
+        "has_time_data": true,
+        "timezone": "America/Montreal",
+        "is_cancelled": false
+      },
+      {
+        "number": 8,
+        "type": "Q3",
+        "timestamp": "2027-05-22T20:00:00Z",
+        "has_time_data": true,
+        "timezone": "America/Montreal",
+        "is_cancelled": false
+      },
+      {
+        "number": 9,
+        "type": "R",
+        "timestamp": "2027-05-23T19:00:00Z",
+        "has_time_data": true,
+        "timezone": "America/Montreal",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Round",
+    "foreign_keys": {
+      "circuit_id": "circuit_r30Ojrot",
+      "year": 2027
+    },
+    "objects": [
+      {
+        "number": 8,
+        "name": "Monaco Grand Prix",
+        "date": "2027-06-06",
+        "race_number": 1180,
+        "wikipedia": "https://en.wikipedia.org/wiki/2027_Monaco_Grand_Prix",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Session",
+    "foreign_keys": {
+      "year": 2027,
+      "round": 8
+    },
+    "objects": [
+      {
+        "number": 1,
+        "type": "FP1",
+        "timestamp": "2027-06-04T10:30:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Monaco",
+        "is_cancelled": false
+      },
+      {
+        "number": 2,
+        "type": "SQ1",
+        "timestamp": "2027-06-04T14:30:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Monaco",
+        "is_cancelled": false
+      },
+      {
+        "number": 3,
+        "type": "SQ2",
+        "timestamp": "2027-06-04T14:30:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Monaco",
+        "is_cancelled": false
+      },
+      {
+        "number": 4,
+        "type": "SQ3",
+        "timestamp": "2027-06-04T14:30:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Monaco",
+        "is_cancelled": false
+      },
+      {
+        "number": 5,
+        "type": "SR",
+        "timestamp": "2027-06-05T10:00:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Monaco",
+        "is_cancelled": false
+      },
+      {
+        "number": 6,
+        "type": "Q1",
+        "timestamp": "2027-06-05T14:00:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Monaco",
+        "is_cancelled": false
+      },
+      {
+        "number": 7,
+        "type": "Q2",
+        "timestamp": "2027-06-05T14:00:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Monaco",
+        "is_cancelled": false
+      },
+      {
+        "number": 8,
+        "type": "Q3",
+        "timestamp": "2027-06-05T14:00:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Monaco",
+        "is_cancelled": false
+      },
+      {
+        "number": 9,
+        "type": "R",
+        "timestamp": "2027-06-06T13:00:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Monaco",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Round",
+    "foreign_keys": {
+      "circuit_id": "circuit_J9ijT6JU",
+      "year": 2027
+    },
+    "objects": [
+      {
+        "number": 9,
+        "name": "Portuguese Grand Prix",
+        "date": "2027-06-20",
+        "race_number": 1181,
+        "wikipedia": "https://en.wikipedia.org/wiki/2027_Portuguese_Grand_Prix",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Session",
+    "foreign_keys": {
+      "year": 2027,
+      "round": 9
+    },
+    "objects": [
+      {
+        "number": 1,
+        "type": "FP1",
+        "timestamp": "2027-06-18T12:30:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Lisbon",
+        "is_cancelled": false
+      },
+      {
+        "number": 2,
+        "type": "FP2",
+        "timestamp": "2027-06-18T16:00:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Lisbon",
+        "is_cancelled": false
+      },
+      {
+        "number": 3,
+        "type": "FP3",
+        "timestamp": "2027-06-19T11:30:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Lisbon",
+        "is_cancelled": false
+      },
+      {
+        "number": 4,
+        "type": "Q1",
+        "timestamp": "2027-06-19T15:00:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Lisbon",
+        "is_cancelled": false
+      },
+      {
+        "number": 5,
+        "type": "Q2",
+        "timestamp": "2027-06-19T15:00:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Lisbon",
+        "is_cancelled": false
+      },
+      {
+        "number": 6,
+        "type": "Q3",
+        "timestamp": "2027-06-19T15:00:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Lisbon",
+        "is_cancelled": false
+      },
+      {
+        "number": 7,
+        "type": "R",
+        "timestamp": "2027-06-20T14:00:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Lisbon",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Round",
+    "foreign_keys": {
+      "circuit_id": "circuit_W8rwFAJs",
+      "year": 2027
+    },
+    "objects": [
+      {
+        "number": 10,
+        "name": "British Grand Prix",
+        "date": "2027-07-04",
+        "race_number": 1182,
+        "wikipedia": "https://en.wikipedia.org/wiki/2027_British_Grand_Prix",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Session",
+    "foreign_keys": {
+      "year": 2027,
+      "round": 10
+    },
+    "objects": [
+      {
+        "number": 1,
+        "type": "FP1",
+        "timestamp": "2027-07-02T11:30:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/London",
+        "is_cancelled": false
+      },
+      {
+        "number": 2,
+        "type": "SQ1",
+        "timestamp": "2027-07-02T15:30:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/London",
+        "is_cancelled": false
+      },
+      {
+        "number": 3,
+        "type": "SQ2",
+        "timestamp": "2027-07-02T15:30:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/London",
+        "is_cancelled": false
+      },
+      {
+        "number": 4,
+        "type": "SQ3",
+        "timestamp": "2027-07-02T15:30:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/London",
+        "is_cancelled": false
+      },
+      {
+        "number": 5,
+        "type": "SR",
+        "timestamp": "2027-07-03T11:00:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/London",
+        "is_cancelled": false
+      },
+      {
+        "number": 6,
+        "type": "Q1",
+        "timestamp": "2027-07-03T15:00:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/London",
+        "is_cancelled": false
+      },
+      {
+        "number": 7,
+        "type": "Q2",
+        "timestamp": "2027-07-03T15:00:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/London",
+        "is_cancelled": false
+      },
+      {
+        "number": 8,
+        "type": "Q3",
+        "timestamp": "2027-07-03T15:00:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/London",
+        "is_cancelled": false
+      },
+      {
+        "number": 9,
+        "type": "R",
+        "timestamp": "2027-07-04T14:00:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/London",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Round",
+    "foreign_keys": {
+      "circuit_id": "circuit_VrXQoBf5",
+      "year": 2027
+    },
+    "objects": [
+      {
+        "number": 11,
+        "name": "Austrian Grand Prix",
+        "date": "2027-07-11",
+        "race_number": 1183,
+        "wikipedia": "https://en.wikipedia.org/wiki/2027_Austrian_Grand_Prix",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Session",
+    "foreign_keys": {
+      "year": 2027,
+      "round": 11
+    },
+    "objects": [
+      {
+        "number": 1,
+        "type": "FP1",
+        "timestamp": "2027-07-09T11:30:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Vienna",
+        "is_cancelled": false
+      },
+      {
+        "number": 2,
+        "type": "FP2",
+        "timestamp": "2027-07-09T15:00:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Vienna",
+        "is_cancelled": false
+      },
+      {
+        "number": 3,
+        "type": "FP3",
+        "timestamp": "2027-07-10T10:30:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Vienna",
+        "is_cancelled": false
+      },
+      {
+        "number": 4,
+        "type": "Q1",
+        "timestamp": "2027-07-10T14:00:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Vienna",
+        "is_cancelled": false
+      },
+      {
+        "number": 5,
+        "type": "Q2",
+        "timestamp": "2027-07-10T14:00:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Vienna",
+        "is_cancelled": false
+      },
+      {
+        "number": 6,
+        "type": "Q3",
+        "timestamp": "2027-07-10T14:00:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Vienna",
+        "is_cancelled": false
+      },
+      {
+        "number": 7,
+        "type": "R",
+        "timestamp": "2027-07-11T13:00:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Vienna",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Round",
+    "foreign_keys": {
+      "circuit_id": "circuit_agKQuDST",
+      "year": 2027
+    },
+    "objects": [
+      {
+        "number": 12,
+        "name": "Belgian Grand Prix",
+        "date": "2027-07-25",
+        "race_number": 1184,
+        "wikipedia": "https://en.wikipedia.org/wiki/2027_Belgian_Grand_Prix",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Session",
+    "foreign_keys": {
+      "year": 2027,
+      "round": 12
+    },
+    "objects": [
+      {
+        "number": 1,
+        "type": "FP1",
+        "timestamp": "2027-07-23T11:30:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Brussels",
+        "is_cancelled": false
+      },
+      {
+        "number": 2,
+        "type": "FP2",
+        "timestamp": "2027-07-23T15:00:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Brussels",
+        "is_cancelled": false
+      },
+      {
+        "number": 3,
+        "type": "FP3",
+        "timestamp": "2027-07-24T10:30:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Brussels",
+        "is_cancelled": false
+      },
+      {
+        "number": 4,
+        "type": "Q1",
+        "timestamp": "2027-07-24T14:00:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Brussels",
+        "is_cancelled": false
+      },
+      {
+        "number": 5,
+        "type": "Q2",
+        "timestamp": "2027-07-24T14:00:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Brussels",
+        "is_cancelled": false
+      },
+      {
+        "number": 6,
+        "type": "Q3",
+        "timestamp": "2027-07-24T14:00:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Brussels",
+        "is_cancelled": false
+      },
+      {
+        "number": 7,
+        "type": "R",
+        "timestamp": "2027-07-25T13:00:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Brussels",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Round",
+    "foreign_keys": {
+      "circuit_id": "circuit_pd4fBIQZ",
+      "year": 2027
+    },
+    "objects": [
+      {
+        "number": 13,
+        "name": "Hungarian Grand Prix",
+        "date": "2027-08-01",
+        "race_number": 1185,
+        "wikipedia": "https://en.wikipedia.org/wiki/2027_Hungarian_Grand_Prix",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Session",
+    "foreign_keys": {
+      "year": 2027,
+      "round": 13
+    },
+    "objects": [
+      {
+        "number": 1,
+        "type": "FP1",
+        "timestamp": "2027-07-30T11:30:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Budapest",
+        "is_cancelled": false
+      },
+      {
+        "number": 2,
+        "type": "FP2",
+        "timestamp": "2027-07-30T15:00:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Budapest",
+        "is_cancelled": false
+      },
+      {
+        "number": 3,
+        "type": "FP3",
+        "timestamp": "2027-07-31T10:30:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Budapest",
+        "is_cancelled": false
+      },
+      {
+        "number": 4,
+        "type": "Q1",
+        "timestamp": "2027-07-31T14:00:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Budapest",
+        "is_cancelled": false
+      },
+      {
+        "number": 5,
+        "type": "Q2",
+        "timestamp": "2027-07-31T14:00:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Budapest",
+        "is_cancelled": false
+      },
+      {
+        "number": 6,
+        "type": "Q3",
+        "timestamp": "2027-07-31T14:00:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Budapest",
+        "is_cancelled": false
+      },
+      {
+        "number": 7,
+        "type": "R",
+        "timestamp": "2027-08-01T13:00:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Budapest",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Round",
+    "foreign_keys": {
+      "circuit_id": "circuit_vmT5q8o7",
+      "year": 2027
+    },
+    "objects": [
+      {
+        "number": 14,
+        "name": "Italian Grand Prix",
+        "date": "2027-09-05",
+        "race_number": 1186,
+        "wikipedia": "https://en.wikipedia.org/wiki/2027_Italian_Grand_Prix",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Session",
+    "foreign_keys": {
+      "year": 2027,
+      "round": 14
+    },
+    "objects": [
+      {
+        "number": 1,
+        "type": "FP1",
+        "timestamp": "2027-09-03T10:30:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Rome",
+        "is_cancelled": false
+      },
+      {
+        "number": 2,
+        "type": "SQ1",
+        "timestamp": "2027-09-03T14:30:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Rome",
+        "is_cancelled": false
+      },
+      {
+        "number": 3,
+        "type": "SQ2",
+        "timestamp": "2027-09-03T14:30:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Rome",
+        "is_cancelled": false
+      },
+      {
+        "number": 4,
+        "type": "SQ3",
+        "timestamp": "2027-09-03T14:30:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Rome",
+        "is_cancelled": false
+      },
+      {
+        "number": 5,
+        "type": "SR",
+        "timestamp": "2027-09-04T10:00:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Rome",
+        "is_cancelled": false
+      },
+      {
+        "number": 6,
+        "type": "Q1",
+        "timestamp": "2027-09-04T14:00:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Rome",
+        "is_cancelled": false
+      },
+      {
+        "number": 7,
+        "type": "Q2",
+        "timestamp": "2027-09-04T14:00:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Rome",
+        "is_cancelled": false
+      },
+      {
+        "number": 8,
+        "type": "Q3",
+        "timestamp": "2027-09-04T14:00:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Rome",
+        "is_cancelled": false
+      },
+      {
+        "number": 9,
+        "type": "R",
+        "timestamp": "2027-09-05T13:00:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Rome",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Round",
+    "foreign_keys": {
+      "circuit_id": "circuit_AkJjYbDY",
+      "year": 2027
+    },
+    "objects": [
+      {
+        "number": 15,
+        "name": "Spanish Grand Prix",
+        "date": "2027-09-12",
+        "race_number": 1187,
+        "wikipedia": "https://en.wikipedia.org/wiki/2027_Spanish_Grand_Prix",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Session",
+    "foreign_keys": {
+      "year": 2027,
+      "round": 15
+    },
+    "objects": [
+      {
+        "number": 1,
+        "type": "FP1",
+        "timestamp": "2027-09-10T11:30:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Madrid",
+        "is_cancelled": false
+      },
+      {
+        "number": 2,
+        "type": "FP2",
+        "timestamp": "2027-09-10T15:00:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Madrid",
+        "is_cancelled": false
+      },
+      {
+        "number": 3,
+        "type": "FP3",
+        "timestamp": "2027-09-11T10:30:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Madrid",
+        "is_cancelled": false
+      },
+      {
+        "number": 4,
+        "type": "Q1",
+        "timestamp": "2027-09-11T14:00:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Madrid",
+        "is_cancelled": false
+      },
+      {
+        "number": 5,
+        "type": "Q2",
+        "timestamp": "2027-09-11T14:00:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Madrid",
+        "is_cancelled": false
+      },
+      {
+        "number": 6,
+        "type": "Q3",
+        "timestamp": "2027-09-11T14:00:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Madrid",
+        "is_cancelled": false
+      },
+      {
+        "number": 7,
+        "type": "R",
+        "timestamp": "2027-09-12T13:00:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Madrid",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Round",
+    "foreign_keys": {
+      "circuit_id": "circuit_l6rYoxTr",
+      "year": 2027
+    },
+    "objects": [
+      {
+        "number": 16,
+        "name": "Azerbaijan Grand Prix",
+        "date": "2027-09-26",
+        "race_number": 1188,
+        "wikipedia": "https://en.wikipedia.org/wiki/2027_Azerbaijan_Grand_Prix",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Session",
+    "foreign_keys": {
+      "year": 2027,
+      "round": 16
+    },
+    "objects": [
+      {
+        "number": 1,
+        "type": "FP1",
+        "timestamp": "2027-09-24T08:30:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Baku",
+        "is_cancelled": false
+      },
+      {
+        "number": 2,
+        "type": "FP2",
+        "timestamp": "2027-09-24T12:00:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Baku",
+        "is_cancelled": false
+      },
+      {
+        "number": 3,
+        "type": "FP3",
+        "timestamp": "2027-09-25T08:30:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Baku",
+        "is_cancelled": false
+      },
+      {
+        "number": 4,
+        "type": "Q1",
+        "timestamp": "2027-09-25T12:00:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Baku",
+        "is_cancelled": false
+      },
+      {
+        "number": 5,
+        "type": "Q2",
+        "timestamp": "2027-09-25T12:00:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Baku",
+        "is_cancelled": false
+      },
+      {
+        "number": 6,
+        "type": "Q3",
+        "timestamp": "2027-09-25T12:00:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Baku",
+        "is_cancelled": false
+      },
+      {
+        "number": 7,
+        "type": "R",
+        "timestamp": "2027-09-26T11:00:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Baku",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Round",
+    "foreign_keys": {
+      "circuit_id": "circuit_wXzpDITo",
+      "year": 2027
+    },
+    "objects": [
+      {
+        "number": 17,
+        "name": "Turkish Grand Prix",
+        "date": "2027-10-03",
+        "race_number": 1189,
+        "wikipedia": "https://en.wikipedia.org/wiki/2027_Turkish_Grand_Prix",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Session",
+    "foreign_keys": {
+      "year": 2027,
+      "round": 17
+    },
+    "objects": [
+      {
+        "number": 1,
+        "type": "FP1",
+        "timestamp": "2027-10-01T10:30:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Istanbul",
+        "is_cancelled": false
+      },
+      {
+        "number": 2,
+        "type": "FP2",
+        "timestamp": "2027-10-01T14:00:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Istanbul",
+        "is_cancelled": false
+      },
+      {
+        "number": 3,
+        "type": "FP3",
+        "timestamp": "2027-10-02T09:30:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Istanbul",
+        "is_cancelled": false
+      },
+      {
+        "number": 4,
+        "type": "Q1",
+        "timestamp": "2027-10-02T13:00:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Istanbul",
+        "is_cancelled": false
+      },
+      {
+        "number": 5,
+        "type": "Q2",
+        "timestamp": "2027-10-02T13:00:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Istanbul",
+        "is_cancelled": false
+      },
+      {
+        "number": 6,
+        "type": "Q3",
+        "timestamp": "2027-10-02T13:00:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Istanbul",
+        "is_cancelled": false
+      },
+      {
+        "number": 7,
+        "type": "R",
+        "timestamp": "2027-10-03T12:00:00Z",
+        "has_time_data": true,
+        "timezone": "Europe/Istanbul",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Round",
+    "foreign_keys": {
+      "circuit_id": "circuit_DAiie4ft",
+      "year": 2027
+    },
+    "objects": [
+      {
+        "number": 18,
+        "name": "Singapore Grand Prix",
+        "date": "2027-10-10",
+        "race_number": 1190,
+        "wikipedia": "https://en.wikipedia.org/wiki/2027_Singapore_Grand_Prix",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Session",
+    "foreign_keys": {
+      "year": 2027,
+      "round": 18
+    },
+    "objects": [
+      {
+        "number": 1,
+        "type": "FP1",
+        "timestamp": "2027-10-08T09:30:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Singapore",
+        "is_cancelled": false
+      },
+      {
+        "number": 2,
+        "type": "FP2",
+        "timestamp": "2027-10-08T13:00:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Singapore",
+        "is_cancelled": false
+      },
+      {
+        "number": 3,
+        "type": "FP3",
+        "timestamp": "2027-10-09T09:30:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Singapore",
+        "is_cancelled": false
+      },
+      {
+        "number": 4,
+        "type": "Q1",
+        "timestamp": "2027-10-09T13:00:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Singapore",
+        "is_cancelled": false
+      },
+      {
+        "number": 5,
+        "type": "Q2",
+        "timestamp": "2027-10-09T13:00:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Singapore",
+        "is_cancelled": false
+      },
+      {
+        "number": 6,
+        "type": "Q3",
+        "timestamp": "2027-10-09T13:00:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Singapore",
+        "is_cancelled": false
+      },
+      {
+        "number": 7,
+        "type": "R",
+        "timestamp": "2027-10-10T12:00:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Singapore",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Round",
+    "foreign_keys": {
+      "circuit_id": "circuit_C8L45nCq",
+      "year": 2027
+    },
+    "objects": [
+      {
+        "number": 19,
+        "name": "United States Grand Prix",
+        "date": "2027-10-24",
+        "race_number": 1191,
+        "wikipedia": "https://en.wikipedia.org/wiki/2027_United_States_Grand_Prix",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Session",
+    "foreign_keys": {
+      "year": 2027,
+      "round": 19
+    },
+    "objects": [
+      {
+        "number": 1,
+        "type": "FP1",
+        "timestamp": "2027-10-22T17:30:00Z",
+        "has_time_data": true,
+        "timezone": "America/Chicago",
+        "is_cancelled": false
+      },
+      {
+        "number": 2,
+        "type": "FP2",
+        "timestamp": "2027-10-22T21:00:00Z",
+        "has_time_data": true,
+        "timezone": "America/Chicago",
+        "is_cancelled": false
+      },
+      {
+        "number": 3,
+        "type": "FP3",
+        "timestamp": "2027-10-23T17:30:00Z",
+        "has_time_data": true,
+        "timezone": "America/Chicago",
+        "is_cancelled": false
+      },
+      {
+        "number": 4,
+        "type": "Q1",
+        "timestamp": "2027-10-23T21:00:00Z",
+        "has_time_data": true,
+        "timezone": "America/Chicago",
+        "is_cancelled": false
+      },
+      {
+        "number": 5,
+        "type": "Q2",
+        "timestamp": "2027-10-23T21:00:00Z",
+        "has_time_data": true,
+        "timezone": "America/Chicago",
+        "is_cancelled": false
+      },
+      {
+        "number": 6,
+        "type": "Q3",
+        "timestamp": "2027-10-23T21:00:00Z",
+        "has_time_data": true,
+        "timezone": "America/Chicago",
+        "is_cancelled": false
+      },
+      {
+        "number": 7,
+        "type": "R",
+        "timestamp": "2027-10-24T20:00:00Z",
+        "has_time_data": true,
+        "timezone": "America/Chicago",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Round",
+    "foreign_keys": {
+      "circuit_id": "circuit_xmtY0hcp",
+      "year": 2027
+    },
+    "objects": [
+      {
+        "number": 20,
+        "name": "Mexico City Grand Prix",
+        "date": "2027-10-31",
+        "race_number": 1192,
+        "wikipedia": "https://en.wikipedia.org/wiki/2027_Mexico_City_Grand_Prix",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Session",
+    "foreign_keys": {
+      "year": 2027,
+      "round": 20
+    },
+    "objects": [
+      {
+        "number": 1,
+        "type": "FP1",
+        "timestamp": "2027-10-29T17:30:00Z",
+        "has_time_data": true,
+        "timezone": "America/Mexico_City",
+        "is_cancelled": false
+      },
+      {
+        "number": 2,
+        "type": "FP2",
+        "timestamp": "2027-10-29T21:00:00Z",
+        "has_time_data": true,
+        "timezone": "America/Mexico_City",
+        "is_cancelled": false
+      },
+      {
+        "number": 3,
+        "type": "FP3",
+        "timestamp": "2027-10-30T17:30:00Z",
+        "has_time_data": true,
+        "timezone": "America/Mexico_City",
+        "is_cancelled": false
+      },
+      {
+        "number": 4,
+        "type": "Q1",
+        "timestamp": "2027-10-30T21:00:00Z",
+        "has_time_data": true,
+        "timezone": "America/Mexico_City",
+        "is_cancelled": false
+      },
+      {
+        "number": 5,
+        "type": "Q2",
+        "timestamp": "2027-10-30T21:00:00Z",
+        "has_time_data": true,
+        "timezone": "America/Mexico_City",
+        "is_cancelled": false
+      },
+      {
+        "number": 6,
+        "type": "Q3",
+        "timestamp": "2027-10-30T21:00:00Z",
+        "has_time_data": true,
+        "timezone": "America/Mexico_City",
+        "is_cancelled": false
+      },
+      {
+        "number": 7,
+        "type": "R",
+        "timestamp": "2027-10-31T20:00:00Z",
+        "has_time_data": true,
+        "timezone": "America/Mexico_City",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Round",
+    "foreign_keys": {
+      "circuit_id": "circuit_tpDerpEj",
+      "year": 2027
+    },
+    "objects": [
+      {
+        "number": 21,
+        "name": "Brazilian Grand Prix",
+        "date": "2027-11-07",
+        "race_number": 1193,
+        "wikipedia": "https://en.wikipedia.org/wiki/2027_S%C3%A3o_Paulo_Grand_Prix",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Session",
+    "foreign_keys": {
+      "year": 2027,
+      "round": 21
+    },
+    "objects": [
+      {
+        "number": 1,
+        "type": "FP1",
+        "timestamp": "2027-11-05T14:30:00Z",
+        "has_time_data": true,
+        "timezone": "America/Sao_Paulo",
+        "is_cancelled": false
+      },
+      {
+        "number": 2,
+        "type": "SQ1",
+        "timestamp": "2027-11-05T18:30:00Z",
+        "has_time_data": true,
+        "timezone": "America/Sao_Paulo",
+        "is_cancelled": false
+      },
+      {
+        "number": 3,
+        "type": "SQ2",
+        "timestamp": "2027-11-05T18:30:00Z",
+        "has_time_data": true,
+        "timezone": "America/Sao_Paulo",
+        "is_cancelled": false
+      },
+      {
+        "number": 4,
+        "type": "SQ3",
+        "timestamp": "2027-11-05T18:30:00Z",
+        "has_time_data": true,
+        "timezone": "America/Sao_Paulo",
+        "is_cancelled": false
+      },
+      {
+        "number": 5,
+        "type": "SR",
+        "timestamp": "2027-11-06T14:00:00Z",
+        "has_time_data": true,
+        "timezone": "America/Sao_Paulo",
+        "is_cancelled": false
+      },
+      {
+        "number": 6,
+        "type": "Q1",
+        "timestamp": "2027-11-06T18:00:00Z",
+        "has_time_data": true,
+        "timezone": "America/Sao_Paulo",
+        "is_cancelled": false
+      },
+      {
+        "number": 7,
+        "type": "Q2",
+        "timestamp": "2027-11-06T18:00:00Z",
+        "has_time_data": true,
+        "timezone": "America/Sao_Paulo",
+        "is_cancelled": false
+      },
+      {
+        "number": 8,
+        "type": "Q3",
+        "timestamp": "2027-11-06T18:00:00Z",
+        "has_time_data": true,
+        "timezone": "America/Sao_Paulo",
+        "is_cancelled": false
+      },
+      {
+        "number": 9,
+        "type": "R",
+        "timestamp": "2027-11-07T17:00:00Z",
+        "has_time_data": true,
+        "timezone": "America/Sao_Paulo",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Round",
+    "foreign_keys": {
+      "circuit_id": "circuit_MGz9yps6",
+      "year": 2027
+    },
+    "objects": [
+      {
+        "number": 22,
+        "name": "Las Vegas Grand Prix",
+        "date": "2027-11-21",
+        "race_number": 1194,
+        "wikipedia": "https://en.wikipedia.org/wiki/2027_Las_Vegas_Grand_Prix",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Session",
+    "foreign_keys": {
+      "year": 2027,
+      "round": 22
+    },
+    "objects": [
+      {
+        "number": 1,
+        "type": "FP1",
+        "timestamp": "2027-11-19T00:30:00Z",
+        "has_time_data": true,
+        "timezone": "America/Los_Angeles",
+        "is_cancelled": false
+      },
+      {
+        "number": 2,
+        "type": "FP2",
+        "timestamp": "2027-11-19T04:00:00Z",
+        "has_time_data": true,
+        "timezone": "America/Los_Angeles",
+        "is_cancelled": false
+      },
+      {
+        "number": 3,
+        "type": "FP3",
+        "timestamp": "2027-11-20T00:30:00Z",
+        "has_time_data": true,
+        "timezone": "America/Los_Angeles",
+        "is_cancelled": false
+      },
+      {
+        "number": 4,
+        "type": "Q1",
+        "timestamp": "2027-11-20T04:00:00Z",
+        "has_time_data": true,
+        "timezone": "America/Los_Angeles",
+        "is_cancelled": false
+      },
+      {
+        "number": 5,
+        "type": "Q2",
+        "timestamp": "2027-11-20T04:00:00Z",
+        "has_time_data": true,
+        "timezone": "America/Los_Angeles",
+        "is_cancelled": false
+      },
+      {
+        "number": 6,
+        "type": "Q3",
+        "timestamp": "2027-11-20T04:00:00Z",
+        "has_time_data": true,
+        "timezone": "America/Los_Angeles",
+        "is_cancelled": false
+      },
+      {
+        "number": 7,
+        "type": "R",
+        "timestamp": "2027-11-21T04:00:00Z",
+        "has_time_data": true,
+        "timezone": "America/Los_Angeles",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Round",
+    "foreign_keys": {
+      "circuit_id": "circuit_2ZoWBxNn",
+      "year": 2027
+    },
+    "objects": [
+      {
+        "number": 23,
+        "name": "Qatar Grand Prix",
+        "date": "2027-12-05",
+        "race_number": 1195,
+        "wikipedia": "https://en.wikipedia.org/wiki/2027_Qatar_Grand_Prix",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Session",
+    "foreign_keys": {
+      "year": 2027,
+      "round": 23
+    },
+    "objects": [
+      {
+        "number": 1,
+        "type": "FP1",
+        "timestamp": "2027-12-03T13:30:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Qatar",
+        "is_cancelled": false
+      },
+      {
+        "number": 2,
+        "type": "SQ1",
+        "timestamp": "2027-12-03T17:30:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Qatar",
+        "is_cancelled": false
+      },
+      {
+        "number": 3,
+        "type": "SQ2",
+        "timestamp": "2027-12-03T17:30:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Qatar",
+        "is_cancelled": false
+      },
+      {
+        "number": 4,
+        "type": "SQ3",
+        "timestamp": "2027-12-03T17:30:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Qatar",
+        "is_cancelled": false
+      },
+      {
+        "number": 5,
+        "type": "SR",
+        "timestamp": "2027-12-04T14:00:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Qatar",
+        "is_cancelled": false
+      },
+      {
+        "number": 6,
+        "type": "Q1",
+        "timestamp": "2027-12-04T18:00:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Qatar",
+        "is_cancelled": false
+      },
+      {
+        "number": 7,
+        "type": "Q2",
+        "timestamp": "2027-12-04T18:00:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Qatar",
+        "is_cancelled": false
+      },
+      {
+        "number": 8,
+        "type": "Q3",
+        "timestamp": "2027-12-04T18:00:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Qatar",
+        "is_cancelled": false
+      },
+      {
+        "number": 9,
+        "type": "R",
+        "timestamp": "2027-12-05T16:00:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Qatar",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Round",
+    "foreign_keys": {
+      "circuit_id": "circuit_6MnmIQpm",
+      "year": 2027
+    },
+    "objects": [
+      {
+        "number": 24,
+        "name": "Abu Dhabi Grand Prix",
+        "date": "2027-12-12",
+        "race_number": 1196,
+        "wikipedia": "https://en.wikipedia.org/wiki/2027_Abu_Dhabi_Grand_Prix",
+        "is_cancelled": false
+      }
+    ]
+  },
+  {
+    "object_type": "Session",
+    "foreign_keys": {
+      "year": 2027,
+      "round": 24
+    },
+    "objects": [
+      {
+        "number": 1,
+        "type": "FP1",
+        "timestamp": "2027-12-10T09:30:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Dubai",
+        "is_cancelled": false
+      },
+      {
+        "number": 2,
+        "type": "SQ1",
+        "timestamp": "2027-12-10T13:30:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Dubai",
+        "is_cancelled": false
+      },
+      {
+        "number": 3,
+        "type": "SQ2",
+        "timestamp": "2027-12-10T13:30:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Dubai",
+        "is_cancelled": false
+      },
+      {
+        "number": 4,
+        "type": "SQ3",
+        "timestamp": "2027-12-10T13:30:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Dubai",
+        "is_cancelled": false
+      },
+      {
+        "number": 5,
+        "type": "SR",
+        "timestamp": "2027-12-11T10:00:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Dubai",
+        "is_cancelled": false
+      },
+      {
+        "number": 6,
+        "type": "Q1",
+        "timestamp": "2027-12-11T14:00:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Dubai",
+        "is_cancelled": false
+      },
+      {
+        "number": 7,
+        "type": "Q2",
+        "timestamp": "2027-12-11T14:00:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Dubai",
+        "is_cancelled": false
+      },
+      {
+        "number": 8,
+        "type": "Q3",
+        "timestamp": "2027-12-11T14:00:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Dubai",
+        "is_cancelled": false
+      },
+      {
+        "number": 9,
+        "type": "R",
+        "timestamp": "2027-12-12T13:00:00Z",
+        "has_time_data": true,
+        "timezone": "Asia/Dubai",
+        "is_cancelled": false
+      }
+    ]
+  }
+]
