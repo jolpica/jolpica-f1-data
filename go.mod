@@ -1,6 +1,6 @@
 module github.com/jolpica/jolpica-f1-data
 
-go 1.26.0
+go 1.26.12
 
 tool github.com/jolpica/jf1
 
